@@ -1,0 +1,24 @@
+{
+  "name": "portfolio-chatbot",
+  "version": "1.0.0",
+  "description": "Portfolio avec assistant IA gratuit déployé sur Netlify",
+  "main": "index.html",
+  "scripts": {
+    "dev": "netlify dev",
+    "build": "echo 'Build completed'",
+    "test": "echo 'No tests specified'"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "netlify-cli": "^17.0.0"
+  },
+  "keywords": [
+    "portfolio",
+    "chatbot",
+    "ai",
+    "netlify",
+    "gratuit"
+  ],
+  "author": "Abdelilah Ourti",
+  "license": "MIT"
+} 
